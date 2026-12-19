@@ -64,14 +64,36 @@
     noAttempts += 1;
     if (noAttempts === 1) {
       whisper.textContent = 'NICE TRY. THE GATE HAS OTHER PLANS.';
-      moveNoButton();
-    } else if (noAttempts === 2) {
-      whisper.textContent = 'YOU HAVE BEEN WARNED.';
       noButton.classList.remove('no-shake');
       void noButton.offsetWidth;
       noButton.classList.add('no-shake');
+    }
+    else if (noAttempts === 2) {
+      whisper.textContent = 'TRY AGAIN.';
+      noButton.classList.remove('no-shake');
+      moveNoButton();
+      
+    } 
+     else if (noAttempts === 3) {
+      whisper.textContent = 'COME ON...';
+      noButton.classList.remove('no-shake');
+      moveNoButton();
+      
+    }
+       else if (noAttempts === 4) {
+      whisper.textContent = 'TIHS IS YOUR LAST CHANCE.';
+      noButton.classList.remove('no-shake');
+      moveNoButton();
+      
+    }
+     else if (noAttempts === 5) {
+      whisper.textContent = 'YOU HAVE BEEN WARNED.';
+      noButton.classList.remove('no-shake');
+      moveNoButton();
+      
+    
     } else {
-      whisper.textContent = 'THE CHOICE HAS BEEN MADE FOR YOU.';
+      whisper.textContent = 'THE CHOICE HAS BEEN MADE!';
       clockSting();
       noButton.classList.add('no-break');
       setTimeout(() => {
