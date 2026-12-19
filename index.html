@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050305">
+  <meta name="description" content="A strange invitation awaits.">
+  <title>Enter the Upside Down?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="haze haze-one" aria-hidden="true"></div>
+  <div class="haze haze-two" aria-hidden="true"></div>
+  <div class="lightning" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+    <section class="invitation" id="invitation" aria-labelledby="question">
+      <p class="subline">Some doors should stay closed.<br>Some invitations are impossible to resist.</p>
+<h1 id="question">
+  <span class="question-top">ENTER THE</span>
+  <span class="question-divider"></span>
+  <em>UPSIDE DOWN?</em>
+</h1>
+      <div class="choices" id="choices">
+        <button class="choice choice-yes" id="yesButton" type="button">YES <span aria-hidden="true">↗</span></button>
+        <button class="choice choice-no" id="noButton" type="button">NO <span aria-hidden="true">×</span></button>
+      </div>
+      <p class="whisper" id="whisper" aria-live="polite">CHOOSE WISELY.</p>
+    </section>
+
+    <section class="reveal" id="reveal" aria-hidden="true">
+      <p class="reveal-kicker">THE OTHER SIDE IS WAITING</p>
+      <a class="poster-link" id="posterLink" href="https://bucketlisters.com/experience/stranger-things-the-diner?utm_source=web&amp;utm_medium=social_share&amp;utm_campaign=stranger-things-the-diner" target="_blank" rel="noopener noreferrer" aria-label="Explore Stranger Things: The Diner on Bucketlisters">
+        <img src="assets/stranger-things-diner.webp" alt="Stranger Things: The Diner event poster, presented by Bucketlisters">
+        <span class="poster-cta">STEP INSIDE <span aria-hidden="true">↗</span></span>
+      </a>
+     <!-- <p class="reveal-note">WELCOME TO THE OTHER SIDE.</p>--> 
+    </section>
+  </main>
+  <div class="sound-note" id="soundNote" aria-live="polite"> </div>
+  <script src="script.js"></script>
+</body>
+</html>
